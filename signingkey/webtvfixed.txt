@@ -1,0 +1,4 @@
+keystore: webtvfixed.jks
+alias: webtv
+storepass: 527da3051b3b760399154900
+keypass: 527da3051b3b760399154900
